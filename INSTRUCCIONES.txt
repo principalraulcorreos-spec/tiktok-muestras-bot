@@ -1,0 +1,54 @@
+===============================================
+ TikTok Shop - Bot Automatizador de Muestras
+===============================================
+
+REQUISITOS
+----------
+1. Windows 10/11
+2. Python 3.8 o superior (https://www.python.org/downloads/)
+   - Al instalar, marcar "Add Python to PATH"
+3. ADB (Android Debug Bridge) - ver paso A
+
+PASO A: Instalar ADB
+--------------------
+1. Descarga "SDK Platform Tools for Windows":
+   https://developer.android.com/tools/releases/platform-tools
+2. Descomprime el .zip en tu carpeta Descargas
+   (debe quedar como: Descargas\platform-tools\adb.exe)
+
+PASO B: Preparar el celular
+----------------------------
+1. Ve a Ajustes > Acerca del teléfono
+2. Toca 7 veces en "Número de compilación" hasta activar "Opciones de desarrollador"
+3. Ve a Ajustes > Opciones de desarrollador
+4. Activa "Depuración USB"
+5. Conecta el celular por cable USB a la PC
+6. Aparecerá un popup en el cel: "Permitir depuración USB" -> toca PERMITIR
+
+PASO C: Configurar el script
+------------------------------
+Abre tiktok_muestras.py con el Bloc de notas y edita estas líneas:
+
+   "dispositivo_adb": "TU_SERIAL_AQUI"
+
+Para encontrar tu serial: abre CMD y escribe:
+   adb devices
+(aparece algo como: R5CW601EZTB  device)
+
+PASO D: Usar el bot
+--------------------
+1. Conecta el celular
+2. Abre TikTok -> TikTok Shop -> Creador -> Muestras
+3. Ve a Invitaciones a colaboraciones > Ver por producto
+4. Doble clic en MUESTRAS_TIKTOK.bat
+5. Acepta el popup de USB en el cel si aparece
+6. Presiona ENTER cuando estés en la lista de muestras
+7. El bot trabaja solo hasta agotar los productos disponibles
+
+NOTAS
+------
+- Máximo 50 muestras por sesión (configurable en el script)
+- El bot salta productos que no se pueden solicitar
+- Si hay error, cierra y vuelve a abrir el .bat
+
+===============================================
